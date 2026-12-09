@@ -1,5 +1,8 @@
 def city_country(name, country):
-    print (f"{name.title()}, {country.title()}")
+    return (f"{name.title()}, {country.title()}")
 
-city_country("myitkyina", "myanmar")
-city_country("Mandalay", 'myanmar')
+city_name1 = city_country("myitkyina", "myanmar")
+city_name2 = city_country("Mandalay", "myanmar")
+
+print (city_name1)
+print (city_name2)

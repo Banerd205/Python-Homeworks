@@ -1,0 +1,5 @@
+from imports_function import imports_function
+import imports_function
+from imports_function import imports_function as imp_func
+import imports_function as imp_func_module
+from imports_function import *
